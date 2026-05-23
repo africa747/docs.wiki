@@ -40,7 +40,7 @@ Este proyecto consiste en la creación de una documentación profesional utiliza
 
 ## Enlaces de interés
 
-- [Repositorio del proyecto](https://github.com/africaa747/docs)
+- [Repositorio del proyecto](https://github.com/africa747/docs)
 - [Documentación desplegada](https://africa747.github.io/docs)
 - [Configuración detallada](Configuración)
 
