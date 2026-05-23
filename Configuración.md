@@ -85,15 +85,18 @@ Con esto, si vamos a nuestro GitHub, podremos ver nuestro repositorio creado.
 
 # 13. Configuración de permisos de GitHub Actions
 
-Desde GitHub, dentro de nuestro repositorio, vamos a ```text
+Desde GitHub, dentro de nuestro repositorio, vamos a 
+```text
 Settings → Actions → General
 ```
 
-Una vez ahí, en la sección ```text
+Una vez ahí, en la sección 
+```text
 Workflow permissions
 ```
 
-Seleccionamos la opción: ```text
+Seleccionamos la opción: 
+```text
 Read and write permissions
 ```
 <img width="849" height="294" alt="image" src="https://github.com/user-attachments/assets/b57e2241-ef51-476f-98a2-66fb6116bc1b" />
@@ -106,9 +109,11 @@ Ahora en vez de ir a la pestaña de Actions en Settings, vamos a Pages
 ```text
 Settings → Pages
 ```
-En la pestaña de source, dejaremos la opción predeterminada ```text
+En la pestaña de source, dejaremos la opción predeterminada 
+```text
 Deploy from a branch
-``` y elegimos que rama de nuestro proyecto queremos.
+``` 
+y elegimos que rama de nuestro proyecto queremos.
 <img width="598" height="439" alt="image" src="https://github.com/user-attachments/assets/90d7a860-0886-4314-841b-2d1c379fb79a" />
 
 # 15. Subida final de cambios
@@ -121,7 +126,8 @@ Después de configurar GitHub Actions hacemos nuestro primer commit:
 
 Tras realizar el push, GitHub Actions ejecuta automáticamente el workflow de despliegue.
 
-El progreso se puede comprobar desde: ```text
+El progreso se puede comprobar desde: 
+```text
 GitHub → Actions
 ```
 <img width="886" height="315" alt="image" src="https://github.com/user-attachments/assets/d5712fb8-ff16-4731-bcbb-268ddc3a1117" />
